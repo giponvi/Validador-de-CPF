@@ -1,3 +1,5 @@
+#Validador de cpf feito por Giovane Vicente
+
 cpf_enviado=str(input('Digite seu CPF: ')).replace('.','').replace('-','')
 print('='*30)
 mls=cpf_enviado[0]*len(cpf_enviado)
